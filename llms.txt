@@ -1,0 +1,47 @@
+# Phoenix Method
+
+> Phoenix Method is an SEO consulting and website management business in The Woodlands, Texas. We work for small businesses across the United States. Contact: hello@phoenixmethodseo.com
+
+## Start here
+
+- [Home](https://www.phoenixmethodseo.com/): What we do and who we do it for.
+- [About](https://www.phoenixmethodseo.com/about/): Who we work for and how we work.
+- [Pricing](https://www.phoenixmethodseo.com/small-business-seo-pricing/): Every price. Plans at $500, $900 and $1,500 a month, setups at $800, no contract.
+- [FAQ](https://www.phoenixmethodseo.com/faq/): Prices, contracts, timelines, the free audit, and what happens after you pay.
+- [Contact](https://www.phoenixmethodseo.com/contact/): Send the form or email us. We reply by email.
+
+## Monthly plans
+
+- [Spark](https://www.phoenixmethodseo.com/plans/spark/): $500 a month. 2 hours of site fixes and updates for sites of up to 10 pages.
+- [Blaze](https://www.phoenixmethodseo.com/plans/blaze/): $900 a month. 6 hours of site fixes and updates for sites of up to 25 pages.
+- [Inferno](https://www.phoenixmethodseo.com/plans/inferno/): $1,500 a month. 12 hours of site fixes and updates for sites of up to 50 pages.
+
+## Services
+
+- [Small business SEO](https://www.phoenixmethodseo.com/small-business-seo/): The main service page.
+- [Website management](https://www.phoenixmethodseo.com/website-management/): We audit, fix and update your site every month. From $500 a month.
+- [Website updates](https://www.phoenixmethodseo.com/website-updates/): Updates without a monthly plan, at $100 an hour.
+- [Local SEO](https://www.phoenixmethodseo.com/services/local-seo/): Google Business Profile build-out, local schema and your first 3 Google posts. $800, one time.
+- [Google Business Profile management](https://www.phoenixmethodseo.com/services/gbp-optimization/): A post every week and your profile kept up to date. $300 a month.
+- [Technical SEO](https://www.phoenixmethodseo.com/services/technical-seo/): Crawlability, indexability, Core Web Vitals, schema and site architecture.
+- [Content SEO](https://www.phoenixmethodseo.com/services/content-seo/): Keyword strategy, blog writing, new landing pages and rewrites.
+- [AI Overview optimization](https://www.phoenixmethodseo.com/services/ai-overview-optimization/): Getting pages ready to be cited in Google's AI answers.
+- [Social media posting](https://www.phoenixmethodseo.com/social-media-posting/): Posting plans from $200 a month.
+- [SEO in The Woodlands, TX](https://www.phoenixmethodseo.com/the-woodlands-seo/): Our local service page.
+
+## Industries
+
+- [All industries](https://www.phoenixmethodseo.com/industries/)
+- [Healthcare SEO](https://www.phoenixmethodseo.com/industries/healthcare-seo/)
+- [Mental health SEO](https://www.phoenixmethodseo.com/industries/mental-health-seo/)
+- [Dental SEO](https://www.phoenixmethodseo.com/industries/dental-seo/)
+- [Agriculture SEO](https://www.phoenixmethodseo.com/industries/agriculture-seo/)
+- [Oil and gas SEO](https://www.phoenixmethodseo.com/industries/oil-gas-seo/)
+
+## Guides and blog
+
+- [Blog](https://www.phoenixmethodseo.com/blog/): Every post.
+- [Google AI Overviews SEO guide](https://www.phoenixmethodseo.com/ai-overviews-seo-optimization-guide.html)
+- [Google's March 2026 core update](https://www.phoenixmethodseo.com/google-core-update-march-2026-seo-guide.html)
+- [WordPress vs. Squarespace SEO for therapists](https://www.phoenixmethodseo.com/wordpress-vs-squarespace-therapist-seo.html)
+- [Sitemap](https://www.phoenixmethodseo.com/sitemap.xml): Every indexable page.
