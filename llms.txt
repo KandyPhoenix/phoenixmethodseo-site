@@ -1,6 +1,6 @@
 # Phoenix Method
 
-> Phoenix Method is an SEO consulting and website management business in The Woodlands, Texas. We work for small businesses across the United States. Contact: hello@phoenixmethodseo.com
+> Phoenix Method is an SEO consulting and website management business in The Woodlands, Texas. We work for small businesses across the United States, including therapy and mental health practices, healthcare and dental practices, oil and gas and agriculture suppliers, and creative professionals. Plans are month to month, with no contract. Contact: hello@phoenixmethodseo.com
 
 ## Start here
 
@@ -27,6 +27,7 @@
 - [Content SEO](https://www.phoenixmethodseo.com/services/content-seo/): Keyword strategy, blog writing, new landing pages and rewrites.
 - [AI Overview optimization](https://www.phoenixmethodseo.com/services/ai-overview-optimization/): Getting pages ready to be cited in Google's AI answers.
 - [Social media posting](https://www.phoenixmethodseo.com/social-media-posting/): Posting plans from $200 a month.
+- [Custom projects](https://www.phoenixmethodseo.com/services/seo-development/): Site rebuilds, platform migrations and other work that does not fit a plan.
 - [SEO in The Woodlands, TX](https://www.phoenixmethodseo.com/the-woodlands-seo/): Our local service page.
 
 ## Industries
