@@ -112,6 +112,8 @@
         .plan-option:hover { border-color: var(--fire-mid); background: var(--bg-card-hover); }
         .plan-option.selected { border-color: var(--fire-start); background: var(--bg-card-hover); box-shadow: 0 0 24px rgba(255, 77, 0, 0.15); }
         .plan-option input { display: none; }
+        .plan-quote { text-decoration: none; color: inherit; }
+        .plan-quote-cta { margin-top: 16px; font-family: var(--font-accent); font-weight: 600; font-size: 0.95rem; color: var(--fire-mid); }
         .plan-name {
             font-family: var(--font-accent);
             font-weight: 600;
@@ -341,8 +343,7 @@
                         <li>Performance baseline report</li>
                     </ul>
                 </div>
-                <div class="plan-option" data-plan="local-seo" data-url="https://square.link/u/yyOI4WcO" onclick="selectPlan(this)">
-                    <input type="radio" name="plan" value="local-seo">
+                <a class="plan-option plan-quote" href="/contact/">
                     <div class="plan-name">Local SEO Setup</div>
                     <div class="plan-price">From $800</div>
                     <div class="plan-type">One-Time</div>
@@ -351,7 +352,8 @@
                         <li>Local schema markup</li>
                         <li>3 GBP posts</li>
                     </ul>
-                </div>
+                    <div class="plan-quote-cta">Ask for a Quote &rarr;</div>
+                </a>
             </div>
 
             <p class="plan-label">Monthly Plans</p>
@@ -525,6 +527,8 @@
 
     var urlParams = new URLSearchParams(window.location.search);
     var preselect = urlParams.get('plan');
+    // The Local SEO Setup is quoted first, so it has no checkout. Old links go to the contact page.
+    if (preselect === 'local-seo') window.location.replace('/contact/');
     if (preselect) {
         var el = document.querySelector('[data-plan="' + preselect + '"]');
         if (el) selectPlan(el);
